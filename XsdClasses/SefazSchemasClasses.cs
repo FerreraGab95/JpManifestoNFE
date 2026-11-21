@@ -14399,6 +14399,10 @@ namespace SefazSchemasClasses
         [System.Xml.Serialization.XmlEnumAttribute("3")]
         Item3,
 
+        /// <summary>Simples Nacional - MEI (NT 2024.001).</summary>
+        [System.Xml.Serialization.XmlEnumAttribute("4")]
+        Item4,
+
     }
 
     [System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
